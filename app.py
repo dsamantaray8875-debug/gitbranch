@@ -1,5 +1,5 @@
 from flask import Flask
-import os windows
+import os main
 
 app = Flask(__name__)
 
